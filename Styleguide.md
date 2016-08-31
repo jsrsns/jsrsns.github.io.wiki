@@ -1,3 +1,6 @@
+### Table of contents
+[HTML](#HTML)
+
 ### HTML
 #### Syntax
 * Nested elements should be indented once.
