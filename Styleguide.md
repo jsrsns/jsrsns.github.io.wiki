@@ -1,4 +1,3 @@
-## Styleguide
 ### HTML
 #### Syntax
 * Nested elements should be indented once.
