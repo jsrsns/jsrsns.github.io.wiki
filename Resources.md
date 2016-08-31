@@ -1,2 +1,2 @@
 + **[Using a custom domain with GitHub Pages](https://help.github.com/articles/using-a-custom-domain-with-github-pages/)**  
-+ **[Sitemaps for GitHub Pages]**(https://help.github.com/articles/sitemaps-for-github-pages/)**
++ **[Sitemaps for GitHub Pages](https://help.github.com/articles/sitemaps-for-github-pages/)**
