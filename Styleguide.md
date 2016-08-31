@@ -78,7 +78,7 @@ HTML attributes should come in this order
 * ``` src ```, ``` href ```
 * ``` title ```, ``` alt ```
 
-### Reduce markup
+#### Reduce markup
 Whenever possible, avoid superfluous parent elements.
 
 ```html
