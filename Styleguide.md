@@ -6,7 +6,7 @@
 [IE Compatibility](#ie-compatibility-mode)  
 [Character Encoding](#character-encoding)  
 [Includes](#css-and-javascript-includes)  
-[Attributes](#attributes-order)  
+[Attributes](#attribute-order)  
 [Markup](#reduce-markup)
 ### [CSS](#css)
 
