@@ -140,10 +140,11 @@ Whenever possible, avoid superfluous parent elements.
 ```
 #### Declaration order
 Property declarations should be grouped in the following order:
-1. Positioning
-2. Box model
-3. Typographie
-4. Visual
+1. Positioning  
+2. Box model  
+3. Typography  
+4. Visual 
+
 
 #### Media query
 Place media queries close to their relevant rule sets and not in a seperate stylesheet or at the end of the document.
