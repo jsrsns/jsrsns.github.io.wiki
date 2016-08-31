@@ -8,7 +8,15 @@
 [Includes](#css-and-javascript-includes)  
 [Attributes](#attribute-order)  
 [Markup](#reduce-markup)
-### [CSS](#css)
+### [CSS](#css)  
+[Syntax](#syntax)  
+[Declarations](#declaration-order)  
+[Media query](#media-query)  
+[Single declarations](#single-declarations)  
+[Shorthand](#shorthand-notation)  
+[Comments](#comments)  
+[Class names](#class-names)  
+[Organization](#organization)
 
 ### HTML
 #### Syntax
