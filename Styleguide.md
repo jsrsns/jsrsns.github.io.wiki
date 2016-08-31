@@ -1,5 +1,5 @@
 ### Table of contents
-### [HTML](#html-1)  
+### HTML  
 [Syntax](#syntax)  
 [Doctype](#html5-doctype)  
 [Language](#language-attribute)  
@@ -8,7 +8,7 @@
 [Includes](#css-and-javascript-includes)  
 [Attributes](#attribute-order)  
 [Markup](#reduce-markup)
-### [CSS](#css-1)  
+### CSS
 [Syntax](#syntax)  
 [Declarations](#declaration-order)  
 [Media query](#media-query)  
