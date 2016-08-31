@@ -1,6 +1,14 @@
 ### Table of contents
 ### [HTML](#html)  
-[CSS](#css)
+[Syntax](#syntax)  
+[Doctype](#html5-doctype)  
+[Language](#language-attribute)  
+[IE Compatibility](#ie-compatibility-mode)  
+[Character Encoding](#character-encoding)  
+[Includes](#css-and-javascript-includes)  
+[Attributes](#attributes-order)  
+[Markup](#reduce-markup)
+### [CSS](#css)
 
 ### HTML
 #### Syntax
