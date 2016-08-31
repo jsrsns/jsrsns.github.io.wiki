@@ -32,7 +32,7 @@
 #### HTML5 Doctype
 Enforce standard mode and consistent rendering with the doctype at the beginning of every HTML page.
 
-#### Langauge attribute
+#### Language attribute
 From the HTML5 spec:
 > Authors are encouraged to specify a lang attribute on the root html
 > element, giving the document's language. This aids speech synthesis
