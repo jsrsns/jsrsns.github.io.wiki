@@ -125,8 +125,8 @@ Whenever possible, avoid superfluous parent elements.
 /* Bad */
 .selector,.selector-two,.selector-three{
   padding:15px; margin:0px 0px 15px;
-  background-color:rba(0, 0, 0, 0.5);
-  box-shadow:0px 1px 2px #CCC,inset 0 1px #FFFFFF }
+  background-color: rgba(0, 0, 0, 0.5);
+  box-shadow: 0px 1px 2px #CCC,inset 0 1px #FFFFFF }
   
 /* Good */
 .selector,
@@ -149,12 +149,35 @@ Property declarations should be grouped in the following order:
 ```css
 .declarations {
   /* Positioning */
-  position: ;
-  top: ;
-  right: ;
-  bottom: ;
-  left: ;
- z-index: ;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+
+  /* Box-model */
+  margin: 0 10px;
+  display: block;
+  float: left;
+  width: 100px;
+  height: 100px;
+  padding: 0 10px;
+
+  /* Typography */
+  font: normal 13px "Helvetica Neue", sans-serif;
+  line-height: 1.5;
+  color: #333;
+  text-align: center;
+
+  /* Visual */
+  background-color: #fff;
+  border: 1px solid #000;
+
+  /* Misc */
+  opacity: 1;
+  cursor: pointer;
+  overflow-y: scroll;
 }
 ```
 
