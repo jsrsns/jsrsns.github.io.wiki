@@ -1,8 +1,2 @@
-Welcome to the jsrsns.github.io wiki!
-
-##Sitemap##
-
-##Directory##
-
-##Styleguide##
+## [Styleguide](https://github.com/jsrsns/jsrsns.github.io/wiki/Styleguide)
 
