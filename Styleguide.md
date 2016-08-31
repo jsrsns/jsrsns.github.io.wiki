@@ -3,7 +3,7 @@
 [Syntax](#syntax)  
 [Doctype](#html5-doctype)  
 [Language](#language-attribute)  
-[IE Compatibility](#ie-compatibility-mode)  
+[IE Compatibilty](#ie-compatibilty-mode)  
 [Character Encoding](#character-encoding)  
 [Includes](#css-and-javascript-includes)  
 [Attributes](#attribute-order)  
