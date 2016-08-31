@@ -1,6 +1,6 @@
 ### Table of contents
-[HTML](#HTML)
-[CSS](#CSS)
+[HTML](#html)  
+[CSS](#css)
 
 ### HTML
 #### Syntax
